@@ -1,0 +1,19 @@
+{
+ "cta": [
+  [
+   "Learn more about Wagtail",
+   "/about/"
+  ]
+ ],
+ "cta_opens": [
+  200,
+  [
+   "About"
+  ]
+ ],
+ "hero": [
+  "Welcome to the Wagtail Bakery!",
+  "A sample site designed to demonstrate the capabilities of the Wagtail Content Management System.",
+  "Learn more about Wagtail"
+ ]
+}

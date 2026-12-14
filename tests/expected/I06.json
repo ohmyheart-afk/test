@@ -1,0 +1,32 @@
+{
+ "99999": {
+  "json": {
+   "message": "No Page matches the given query."
+  },
+  "status": 404
+ },
+ "fields=date_published,tags": {
+  "json": {
+   "message": "unknown fields: date_published, tags"
+  },
+  "status": 400
+ },
+ "fields=zzz": {
+  "json": {
+   "message": "unknown fields: zzz"
+  },
+  "status": 400
+ },
+ "limit=500": {
+  "json": {
+   "message": "limit cannot be higher than 20"
+  },
+  "status": 400
+ },
+ "nonsense": {
+  "json": {
+   "message": "query parameter is not an operation or a recognised field: nonsense"
+  },
+  "status": 400
+ }
+}

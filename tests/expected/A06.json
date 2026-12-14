@@ -1,0 +1,81 @@
+{
+ "/": {
+  "links": [],
+  "text": []
+ },
+ "/about/": {
+  "links": [
+   [
+    "Home",
+    "/"
+   ]
+  ],
+  "text": [
+   "Home",
+   "About"
+  ]
+ },
+ "/blog/": {
+  "links": [
+   [
+    "Home",
+    "/"
+   ]
+  ],
+  "text": [
+   "Home",
+   "Blog"
+  ]
+ },
+ "/blog/wild-yeast/": {
+  "links": [
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Blog",
+    "/blog/"
+   ]
+  ],
+  "text": [
+   "Home",
+   "Blog",
+   "Tracking Wild Yeast"
+  ]
+ },
+ "/breads/anadama-bread/": {
+  "links": [
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Breads",
+    "/breads/"
+   ]
+  ],
+  "text": [
+   "Home",
+   "Breads",
+   "Anadama"
+  ]
+ },
+ "/locations/akranes/": {
+  "links": [
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Locations",
+    "/locations/"
+   ]
+  ],
+  "text": [
+   "Home",
+   "Locations",
+   "Akranes"
+  ]
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "label": "Mobile menu",
+ "script_files_exist": [
+  true,
+  true
+ ],
+ "scripts": [
+  "/static/js/jquery-1.12.4.min.js",
+  "/static/js/bootstrap.min.js"
+ ],
+ "target_exists": true
+}

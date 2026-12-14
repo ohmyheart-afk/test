@@ -1,0 +1,152 @@
+{
+ "/": {
+  "images": 15,
+  "missing": [],
+  "status": 200
+ },
+ "/about/": {
+  "images": 1,
+  "missing": [],
+  "status": 200
+ },
+ "/blog/": {
+  "images": 6,
+  "missing": [],
+  "status": 200
+ },
+ "/blog/bread-circuses/": {
+  "images": 4,
+  "missing": [],
+  "status": 200
+ },
+ "/blog/desserts-benefits/": {
+  "images": 3,
+  "missing": [],
+  "status": 200
+ },
+ "/blog/icelandic-baking/": {
+  "images": 4,
+  "missing": [],
+  "status": 200
+ },
+ "/blog/joy-baking-soda/": {
+  "images": 5,
+  "missing": [],
+  "status": 200
+ },
+ "/blog/sliced-bread/": {
+  "images": 4,
+  "missing": [],
+  "status": 200
+ },
+ "/blog/wild-yeast/": {
+  "images": 3,
+  "missing": [],
+  "status": 200
+ },
+ "/breads/": {
+  "images": 11,
+  "missing": [],
+  "status": 200
+ },
+ "/breads/anadama-bread/": {
+  "images": 2,
+  "missing": [],
+  "status": 200
+ },
+ "/breads/anpan/": {
+  "images": 2,
+  "missing": [],
+  "status": 200
+ },
+ "/breads/appam-hoppers/": {
+  "images": 2,
+  "missing": [],
+  "status": 200
+ },
+ "/breads/arepa/": {
+  "images": 2,
+  "missing": [],
+  "status": 200
+ },
+ "/breads/bagel/": {
+  "images": 2,
+  "missing": [],
+  "status": 200
+ },
+ "/breads/baguette-french-stick-french-bread/": {
+  "images": 2,
+  "missing": [],
+  "status": 200
+ },
+ "/breads/bammy/": {
+  "images": 2,
+  "missing": [],
+  "status": 200
+ },
+ "/breads/bazin/": {
+  "images": 2,
+  "missing": [],
+  "status": 200
+ },
+ "/breads/bhakri/": {
+  "images": 2,
+  "missing": [],
+  "status": 200
+ },
+ "/breads/black-bread/": {
+  "images": 2,
+  "missing": [],
+  "status": 200
+ },
+ "/breads/bolani/": {
+  "images": 2,
+  "missing": [],
+  "status": 200
+ },
+ "/contact-us/": {
+  "images": 0,
+  "missing": [],
+  "status": 200
+ },
+ "/gallery/": {
+  "images": 12,
+  "missing": [],
+  "status": 200
+ },
+ "/locations/": {
+  "images": 6,
+  "missing": [],
+  "status": 200
+ },
+ "/locations/akranes/": {
+  "images": 1,
+  "missing": [],
+  "status": 200
+ },
+ "/locations/hofn/": {
+  "images": 1,
+  "missing": [],
+  "status": 200
+ },
+ "/locations/london/": {
+  "images": 1,
+  "missing": [],
+  "status": 200
+ },
+ "/locations/new-york/": {
+  "images": 1,
+  "missing": [],
+  "status": 200
+ },
+ "/locations/reykjavik/": {
+  "images": 1,
+  "missing": [],
+  "status": 200
+ },
+ "/locations/wellington/": {
+  "images": 1,
+  "missing": [],
+  "status": 200
+ }
+}

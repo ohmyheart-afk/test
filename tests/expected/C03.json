@@ -1,0 +1,136 @@
+{
+ "baking": {
+  "chain": [
+   [
+    "/blog/tags/baking/",
+    301
+   ]
+  ],
+  "status": 200,
+  "titles": [
+   "The Greatest Thing Since Sliced Bread"
+  ],
+  "viewing": [
+   "Viewing all blog posts by baking"
+  ]
+ },
+ "dessert": {
+  "chain": [
+   [
+    "/blog/tags/dessert/",
+    301
+   ]
+  ],
+  "status": 200,
+  "titles": [
+   "Desserts with Benefits"
+  ],
+  "viewing": [
+   "Viewing all blog posts by dessert"
+  ]
+ },
+ "fermentation": {
+  "chain": [
+   [
+    "/blog/tags/fermentation/",
+    301
+   ]
+  ],
+  "status": 200,
+  "titles": [
+   "Tracking Wild Yeast",
+   "The Great Icelandic Baking Show"
+  ],
+  "viewing": [
+   "Viewing all blog posts by fermentation"
+  ]
+ },
+ "fire": {
+  "chain": [
+   [
+    "/blog/tags/fire/",
+    301
+   ]
+  ],
+  "status": 200,
+  "titles": [
+   "Bread and Circuses"
+  ],
+  "viewing": [
+   "Viewing all blog posts by fire"
+  ]
+ },
+ "grain": {
+  "chain": [
+   [
+    "/blog/tags/grain/",
+    301
+   ]
+  ],
+  "status": 200,
+  "titles": [
+   "The Great Icelandic Baking Show",
+   "The Joy of (Baking) Soda"
+  ],
+  "viewing": [
+   "Viewing all blog posts by grain"
+  ]
+ },
+ "hrefs": [
+  "/blog/tags/baking",
+  "/blog/tags/dessert",
+  "/blog/tags/fermentation",
+  "/blog/tags/fire",
+  "/blog/tags/grain",
+  "/blog/tags/sandwich",
+  "/blog/tags/soda",
+  "/blog/tags/yeast"
+ ],
+ "sandwich": {
+  "chain": [
+   [
+    "/blog/tags/sandwich/",
+    301
+   ]
+  ],
+  "status": 200,
+  "titles": [
+   "The Greatest Thing Since Sliced Bread"
+  ],
+  "viewing": [
+   "Viewing all blog posts by sandwich"
+  ]
+ },
+ "soda": {
+  "chain": [
+   [
+    "/blog/tags/soda/",
+    301
+   ]
+  ],
+  "status": 200,
+  "titles": [
+   "The Joy of (Baking) Soda"
+  ],
+  "viewing": [
+   "Viewing all blog posts by soda"
+  ]
+ },
+ "yeast": {
+  "chain": [
+   [
+    "/blog/tags/yeast/",
+    301
+   ]
+  ],
+  "status": 200,
+  "titles": [
+   "Tracking Wild Yeast",
+   "Bread and Circuses",
+   "The Joy of (Baking) Soda"
+  ],
+  "viewing": [
+   "Viewing all blog posts by yeast"
+  ]
+ }
+}

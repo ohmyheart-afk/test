@@ -1,0 +1,35 @@
+{
+ "FRI 12:00": [
+  "This location is currently open"
+ ],
+ "MON 08:59": [
+  "Sorry, this location is currently closed"
+ ],
+ "MON 09:00": [
+  "This location is currently open"
+ ],
+ "MON 12:00": [
+  "This location is currently open"
+ ],
+ "MON 18:00": [
+  "This location is currently open"
+ ],
+ "MON 18:01": [
+  "Sorry, this location is currently closed"
+ ],
+ "SAT 12:00": [
+  "This location is currently open"
+ ],
+ "SUN 12:00": [
+  "Sorry, this location is currently closed"
+ ],
+ "THU 12:00": [
+  "Sorry, this location is currently closed"
+ ],
+ "TUE 12:00": [
+  "Sorry, this location is currently closed"
+ ],
+ "WED 12:00": [
+  "This location is currently open"
+ ]
+}

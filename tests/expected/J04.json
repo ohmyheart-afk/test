@@ -1,0 +1,16 @@
+{
+ "queries": {
+  "chocolate": 2,
+  "circus": 1,
+  "london": 1
+ },
+ "submissions": [
+  {
+   "body": "Love what you guys are doing with the site so far.",
+   "purpose": "Feedback",
+   "subject": "What's up?",
+   "your_email": "shacker@birdhouse.org",
+   "your_name": "Scot Hacker"
+  }
+ ]
+}

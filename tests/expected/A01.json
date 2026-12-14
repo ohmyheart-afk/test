@@ -1,0 +1,12 @@
+{
+ "home": {
+  "h1": [
+   "Welcome to the Wagtail Bakery!"
+  ],
+  "status": 200
+ },
+ "logo": [
+  "The Wagtail Bakery",
+  "/"
+ ]
+}

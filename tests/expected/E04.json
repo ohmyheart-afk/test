@@ -1,0 +1,21 @@
+{
+ "address": [
+  "Skagabraut 43,",
+  "300 Akranes,",
+  "Iceland"
+ ],
+ "lat_lng_in_script": [
+  [
+   "lat",
+   "64.3214253"
+  ],
+  [
+   "lng",
+   "-22.0674947"
+  ]
+ ],
+ "map_box": true,
+ "map_script_hosts": [
+  "maps.googleapis.com"
+ ]
+}

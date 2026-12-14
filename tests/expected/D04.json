@@ -1,0 +1,41 @@
+{
+ "anadama-bread": {
+  "links": [],
+  "status": 200,
+  "text": [
+   "Anadama",
+   "It is not readily agreed exactly when or where the bread originated, except it existed before 1850 in Rockport, Massachusetts. It is thought to have come from the local fishing community, but it may have come through the Finnish community of local stonecutters.",
+   "Origin",
+   "United States (New England)",
+   "Type",
+   "Yeast bread"
+  ],
+  "title": "Wagtail demo bakery Anadama"
+ },
+ "anpan": {
+  "links": [],
+  "status": 200,
+  "text": [
+   "Anpan",
+   "Anpan was first made in 1875, during the Meiji period, by a man called Yasubei Kimura, a samurai who lost his job with the rise of the conscript Imperial Army and the dissolution of the samurai as a social class.",
+   "Origin",
+   "Japan",
+   "Type",
+   "Sweet bun"
+  ],
+  "title": "Wagtail demo bakery Anpan"
+ },
+ "bolani": {
+  "links": [],
+  "status": 200,
+  "text": [
+   "Bolani",
+   "Perakai is made for special occasions like birthday parties, engagement parties or holidays.",
+   "Origin",
+   "Afghanistan",
+   "Type",
+   "Flatbread"
+  ],
+  "title": "Wagtail demo bakery Bolani"
+ }
+}

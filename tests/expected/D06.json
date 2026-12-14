@@ -1,0 +1,59 @@
+{
+ "1": [],
+ "11": [
+  {
+   "hrefs": [
+    null,
+    null
+   ],
+   "text": [
+    "previous",
+    "1 (current)",
+    "next"
+   ]
+  }
+ ],
+ "13": [
+  {
+   "hrefs": [
+    null,
+    "?page=&page=2",
+    "?page=2"
+   ],
+   "text": [
+    "previous",
+    "1 (current)",
+    "2",
+    "next"
+   ]
+  }
+ ],
+ "13 page 2": [
+  {
+   "hrefs": [
+    "?page=1",
+    "?page=&page=1",
+    null
+   ],
+   "text": [
+    "previous",
+    "1",
+    "2 (current)",
+    "next"
+   ]
+  }
+ ],
+ "2": [
+  {
+   "hrefs": [
+    null,
+    null
+   ],
+   "text": [
+    "previous",
+    "1 (current)",
+    "next"
+   ]
+  }
+ ]
+}

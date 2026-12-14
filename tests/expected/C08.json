@@ -1,0 +1,10 @@
+{
+ "links": [],
+ "status": 200,
+ "text": [
+  "Blog",
+  "Welcome to our blog",
+  "Oh, snap. Looks like we were too busy baking to write any blog posts. Sorry."
+ ],
+ "title": "Wagtail demo bakery Wagtail Bakeries Blog"
+}

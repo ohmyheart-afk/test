@@ -1,0 +1,20 @@
+{
+ "/blog/nope/": {
+  "links": [],
+  "status": 404,
+  "text": [
+   "Page not found",
+   "Sorry, this page could not be found."
+  ],
+  "title": "Wagtail demo bakery"
+ },
+ "/nope/": {
+  "links": [],
+  "status": 404,
+  "text": [
+   "Page not found",
+   "Sorry, this page could not be found."
+  ],
+  "title": "Wagtail demo bakery"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "form": [
+  "/search",
+  "get",
+  "q"
+ ],
+ "redirect": {
+  "location": "/search/?q=yeast",
+  "status": 301
+ },
+ "result": [
+  [
+   "Blog post: Tracking Wild Yeast",
+   "/blog/wild-yeast/"
+  ]
+ ]
+}
